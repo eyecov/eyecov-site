@@ -2,6 +2,12 @@
 
 All notable changes to EyeCov Site are tracked here.
 
+## [1.0.1] - 2026-12-24
+
+- Update Laravel, Livewire, Vite, Tailwind CSS and Playwright.
+- Move to Pest 5, its stable Laravel plugin and PHPUnit 13.
+- Use the PHP 8.4 MySQL driver constant for SSL connections.
+
 ## [1.0.0] - 2026-05-02
 
 ### Added

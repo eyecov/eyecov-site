@@ -10,6 +10,7 @@ npm install
 cp .env.example .env
 php artisan key:generate
 php artisan migrate
+PLAYWRIGHT_BROWSERS_PATH=0 npx playwright install chromium --only-shell
 composer run dev
 ```
 
@@ -24,6 +25,11 @@ composer pest:browser
 ```
 
 Use the smallest relevant test while working. Run the full set before handing the work over.
+
+## Updating dependencies
+
+- Keep Playwright on 1.65.x until Pest can keep the server running with 1.66.1. Run both browser tests after changing it.
+- Test Rector and PHPStan together. The shared coding style uses sets removed in Rector 2.9. Rector 2.8.5 fails on `TypeAliasTagValueNode::$templateTypes` with PHPStan 2.4.1.
 
 ## Pull Requests
 
